@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Journey - 1 Year Anniversary</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Hearts Container -->
+    <div id="hearts-container"></div>
+
+    <!-- Music Player -->
+    <div class="music-player">
+        <div class="music-controls">
+            <button id="play-pause-btn" class="music-btn">▶️</button>
+            <button id="next-track-btn" class="music-btn">⏭️</button>
+        </div>
+        <div class="track-info">
+            <span id="track-name">Đang tải nhạc...</span>
+        </div>
+    </div>
+    <audio id="bg-music"></audio>
+
+    <!-- Section 1: Hero -->
+    <header class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <h1 class="hero-title">Happy 1st Anniversary!</h1>
+            <p class="hero-subtitle">Our journey of love started...</p>
+
+            <div class="counter" id="counter">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <span class="time-label">Ngày</span>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <span class="time-label">Giờ</span>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <span class="time-label">Phút</span>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <span class="time-label">Giây</span>
+                </div>
+            </div>
+            <a href="#timeline" class="scroll-down">↓ Kéo xuống để xem tiếp ↓</a>
+        </div>
+    </header>
+
+    <!-- Section 2: Timeline -->
+    <section class="timeline-section" id="timeline">
+        <h2 class="section-title reveal">Hành Trình Của Chúng Ta</h2>
+        <ul class="timeline">
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Những ngày đầu bên nhau ...</div>
+                    <div class="content">
+                        <img src="images/1.jpg" alt="First meet" class="media-item">
+                        <p>Lần đầu tiên đi ngắm pháo hoa cùng nhau, nhưng thực ra anh ngắm em nhiều hơn bất cứ thứ gì.
+                        </p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Lần đầu đi Study Date</div>
+                    <div class="content">
+                        <img src="images/2.jpg" alt="First kiss" class="media-item">
+                        <p>Khoảnh khắc thời gian như ngừng lại, ngọt ngào và khó quên.</p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Trông Hiệu quả ha</div>
+                    <div class="content">
+                        <video src="videos/1.mp4" muted loop autoplay playsinline class="media-item"></video>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Lần đầu đi concert cùng nhau.</div>
+                    <div class="content">
+                        <img src="images/3.jpg" alt="Memory" class="media-item">
+                        <p>Cùng nhau tận hưởng những bài hát thật hay, cùng nhau nghêu ngao hát tới khàn cổ.</p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">À quên chúng mình trên đường đi concert này.</div>
+                    <div class="content">
+                        <video src="videos/2.mp4" muted loop autoplay playsinline class="media-item"></video>
+                        <p>Đáng iu chưa nì....</p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Mặt quạo chưa kìa ...</div>
+                    <div class="content">
+                        <img src="images/4.jpg" alt="Memory" class="media-item">
+                    </div>
+                </div>
+            </li>
+
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Ăn cũng đáng iu nữa.</div>
+                    <div class="content">
+                        <img src="images/5.jpg" alt="Memory" class="media-item">
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Lần đầu hai đứa xa nhau</div>
+                    <div class="content">
+                        <img src="images/7.jpg" alt="Memory" class="media-item">
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Lần đầu đi du lịch xong qua đêm cùng một nơiiii.</div>
+                    <div class="content">
+                        <video src="videos/3.mp4" muted loop autoplay playsinline class="media-item"></video>
+                        <p>Ẻm bảo tôi ngủ sofa tôi setup ngủ thật hoá ra ẻm hong có ý định ấy.</p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Hong thể say</div>
+                    <div class="content">
+                        <img src="images/6.jpg" alt="Memory" class="media-item">
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Sao a chẳng nghe em, em về được mà huhuhuhuhu.</div>
+                    <div class="content">
+                        <img src="images/8.jpg" alt="Memory" class="media-item">
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Chúng mình đi chụp ptb khi mới quay lại nè!</div>
+                    <div class="content">
+                        <video src="videos/4.mp4" muted loop autoplay playsinline class="media-item"></video>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Đây nữa đáng iu chưaaaaa.</div>
+                    <div class="content">
+                        <video src="videos/5.mp4" muted loop autoplay playsinline class="media-item"></video>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Những nụ cười</div>
+                    <div class="content">
+                        <img src="images/9.jpg" alt="Memory" class="media-item">
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Cố gắng +10 nét chữ -100 điểm.</div>
+                    <div class="content">
+                        <video src="videos/6.mp4" muted loop autoplay playsinline class="media-item"></video>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Kỷ niệm khó quên</div>
+                    <div class="content">
+                        <img src="images/10.jpg" alt="Memory" class="media-item">
+                    </div>
+                </div>
+            </li>
+
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Chờ ẻm sau khi vượt ngàn chông gai</div>
+                    <div class="content">
+                        <img src="images/11.jpg" alt="Memory" class="media-item">
+                        <p>Đi bộ cỡ 5km máy quá mua được mí bó hoa xinh hehe</p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">hai đứa lại ở đây</div>
+                    <div class="content">
+                        <img src="images/12.jpg" alt="Memory" class="media-item">
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Hành trình tiếp nối và quyết không rời.</div>
+                    <div class="content">
+                        <video src="videos/7.mp4" muted loop autoplay playsinline class="media-item"></video>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal" id="continued-memories">
+                <div class="timeline-item">
+                    <div class="date">Hum nay bà bị ốm rùi, bé chăm bà thí là a trốn côn ty quy chới mí bé lun hihi.> </div>
+                    <div class="content">
+                        <video src="videos/8.mp4" muted loop autoplay playsinline class="media-item"></video>
+                        <p>Hai đứa đi chơi xong tranh cả chỗ cụa mí bé lun mò</p>
+                    </div>
+                    <div class="date"></div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Bé iu của anh bảo vệ đồ án nì</div>
+                    <div class="content">
+                        <video src="videos/9.mp4" muted loop autoplay playsinline class="media-item"></video>
+                        <p>Anh biết dạo này bé làm bài áp lực lắm, có lúc anh gọi điện thấy mắt đỏ hoe anh thương bé lắm. Bé cừ lắm đấy! chúc mừng bé iu bảo về đồ án thành công nhé ❤️<br> PS. Bé còn bảo anh đừng tới nữa còn lâu nhé. thí mà trùng hợp thí nào vừa tới thang máy thấy bé bước ra hoá ra mình còn bất ngờ hơn bé.</p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Đi bão nèeee!</div>
+                    <div class="content">
+                        <img src="images/13.jpg" alt="Memory" class="media-item">
+                        <p>Dạo này tới phiên a bận tối tăm mặt mũi với đồ án. Hai đứa cũng lâu chẳng được gặp nhau. Gọi điện thì thấy trong mắt em buồn lắm thế là thôi kệ đi kiểu gì cũng xong thấy hết hiệp một cái là a phi tới chỗ bé liền. Đi đường vẫn mải nghĩ về bài thế là cứ như trên mây ấy nhưng gặp bé thấy bé vui tinh thần cũng tốt hơn hẳn </p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Tới lượt a bảo vệ đồ án</div>
+                    <div class="content">
+                        <img src="images/14.jpg" alt="Memory" class="media-item">
+                        <p>Cuối cùng cũng tới lượt anh được thở phào rùi. Thí mà anh lại phải đi xa luôn hai đứa còn chưa kịp đi chơi gì nữa.</p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">❤️</div>
+                    <div class="content">
+                        <img src="images/15.jpg" alt="Memory" class="media-item">
+                        <p>Hôm nay a phải đi xa rồi. Tối trước bé khum ngủ được thế là lên xe cái bé ngủ lun đượt mò 🤭</p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date">Anh phải lên máy bay gòi</div>
+                    <div class="content">
+                        <video src="videos/10.mp4" muted loop autoplay playsinline class="media-item"></video>
+                        <p>Anh đọc xong thư của em thấy buồn lắm, chắc tối qua bé mới viết cho anh đúng không còn cả nược mắt nì🤭 Thật buồn khi phải chia xa nhỉ. A luôn rất ghét phải chia xa một ai vì chẳng ai biết bao giờ gặp lại và khi gặp lại người đó như thế nào. Nhưng anh tin đây là cơ hội tốt và sẽ giúp anh sớm có công việc ổn định để người a yêu không phải chờ lâu</p>
+                    </div>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="timeline-item">
+                    <div class="date"></div>
+                    <div class="content">
+                        <video src="videos/11.mp4" muted loop autoplay playsinline class="media-item"></video>
+                        <p>Hum nay a xin được nghỉ phép thêm một chút này. A cứ lo không biết đưa bé đi chơi khi nào tết ngắn quá mà. Năm nay nhà còn dính chuyện buồn không đi đâu được không đi chơi được nữa chắc bé buốn lắm. Anh báo mí bé tin này bé có vẻ vui lắm làm anh cũng mong chờ nựa uii sắp được về quê gòiiii</p>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Section 3: A little message before more memories -->
+    <div class="more-memories-intro" id="more-memories-intro" role="dialog" aria-modal="true" aria-label="Lời nhắn bất ngờ">
+        <div class="more-memories-card">
+            <span class="intro-heart" aria-hidden="true">♥</span>
+            <p class="more-memories-message">Tưởng hết rùi đúng hong còn lâu nhé!<br>Anh sẽ luôn cập nhật những khoảnh khắc của chúng mình vào đây cho bé xem thoả thích lunnnnn <span aria-label="trái tim">♥</span></p>
+            <a class="btn-primary continue-link" href="#gallery">Xem tiếp <span aria-hidden="true">↓</span></a>
+        </div>
+    </div>
+
+    <!-- Section 4: Love Letter -->
+    <section class="letter-section reveal" id="letter">
+        <h2 class="section-title">Gửi Em...</h2>
+        <div class="paper">
+            <p id="typewriter-text"></p>
+        </div>
+    </section>
+
+    <!-- Section 5: Photo Gallery -->
+    <section class="gallery-section" id="gallery">
+        <h2 class="section-title reveal">Thư Viện Kỷ Niệm</h2>
+        <div class="gallery-grid">
+            <!-- Sequence: Img, Img, Vid -->
+            <img src="images/3.jpg" alt="Memory" class="media-item reveal">
+            <img src="images/4.jpg" alt="Memory" class="media-item reveal">
+            <video src="videos/2.mp4" muted loop autoplay playsinline class="media-item reveal"></video>
+
+            <img src="images/5.jpg" alt="Memory" class="media-item reveal">
+            <img src="images/6.jpg" alt="Memory" class="media-item reveal">
+            <video src="videos/3.mp4" muted loop autoplay playsinline class="media-item reveal"></video>
+
+            <img src="images/7.jpg" alt="Memory" class="media-item reveal">
+            <img src="images/8.jpg" alt="Memory" class="media-item reveal">
+            <video src="videos/4.mp4" muted loop autoplay playsinline class="media-item reveal"></video>
+
+            <img src="images/9.jpg" alt="Memory" class="media-item reveal">
+            <img src="images/10.jpg" alt="Memory" class="media-item reveal">
+            <video src="videos/5.mp4" muted loop autoplay playsinline class="media-item reveal"></video>
+
+            <img src="images/11.jpg" alt="Memory" class="media-item reveal">
+            <img src="images/12.jpg" alt="Memory" class="media-item reveal">
+            <video src="videos/6.mp4" muted loop autoplay playsinline class="media-item reveal"></video>
+
+            <video src="videos/7.mp4" muted loop autoplay playsinline class="media-item reveal"></video>
+        </div>
+    </section>
+
+    <!-- The Lightbox Modal -->
+    <div id="lightbox-modal" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content-wrapper">
+            <img id="lightbox-img" class="lightbox-content" src="" alt="Zoomed memory">
+            <video id="lightbox-video" class="lightbox-content" src="" controls></video>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
